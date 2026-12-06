@@ -1,0 +1,17 @@
+{
+  "name": "hostel-student-life-hub",
+  "version": "1.0.0",
+  "description": "Hostel and Student Life Hub with dedicated Student Login Portal and Manager Login Portal",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "keywords": [
+    "hostel-management",
+    "student-portal",
+    "manager-portal",
+    "campus-life"
+  ],
+  "license": "MIT"
+}
